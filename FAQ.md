@@ -1,3 +1,11 @@
+* [General](#general)
+* [Being part of VT-City](#being-part-of-vt-city)
+* [ICO-Frequently Asked Questions](#ico-frequently-asked-questions)
+* [Culture](#culture)
+* [Economy](#economy)
+* [Mining](#mining)
+* [About us](#about-us)
+
 ## General
 
 ### What is VT-City ?
