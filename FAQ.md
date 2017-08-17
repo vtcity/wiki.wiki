@@ -24,10 +24,10 @@ BlockChain is VT-City Backbone, all Transactions, Land Creation process are reco
 We had recently launched our alpha testing release and working hard to bring first class VR and BlockChain experience to everyone. VT-City official launch date is Dec 25 2017, there will be 2 more major releases in the coming year. Patches and enhancements are rolled out iteratively every month.
 
 ### Where can i found VT-City Whitepaper?
-Please found VT-City Whitepaper here. Feel free to contact us for any enquiries. Thanks !
+Please found [VT-City Whitepaper here](https://drive.google.com/file/d/0B6nDdpPHjew5NHlCOUhaOVZpemM/view). Feel free to contact us for any enquiries. Thanks !
 
 ### Where can i found VT-City ICO Terms and Conditions?
-Please found Token Sale Terms and Conditions here. Feel free to contact us for any enquiries. Thanks !
+Please found [Token Sale Terms and Conditions here](https://drive.google.com/file/d/0B6nDdpPHjew5eGthdXpMNGN3WWM/view). Feel free to contact us for any enquiries. Thanks !
 
 ### Support
 For General Questions and Inquiries please email info@vt-city.io. 
